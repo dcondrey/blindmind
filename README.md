@@ -1,8 +1,7 @@
 <img align="left" width="108" height="108" alt="BlindMind logo" src="assets/icon.png">
-
-# BlindMind
-**Evolutionary Idea Generation via Blind Variation & Selective Retention**  
-*The personal, local-first alternative to FunSearch, AlphaEvolve, and EvoGens—built for human concepts, not code.*
+<h3>BlindMind</h3>
+<strong>Evolutionary Idea Generation via Blind Variation &amp; Selective Retention</strong><br>
+<em>The personal, local-first alternative to FunSearch, AlphaEvolve, and EvoGens—built for human concepts, not code.</em>
 <br clear="left">
 
 <p>
